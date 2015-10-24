@@ -7,15 +7,15 @@
 ## 认证方式
 1. 客户端Mauth认证
 Header： Authorization:MAuth 1234567899abcdef  
-其中Mauth后的值是每次登陆后下发给客户端的，[生成方法](sofn/app-engine/blob/master/frame/src/main/java/com/appengine/auth/spi/MAuthSpi.java) 
+其中Mauth后的值是每次登陆后下发给客户端的，[生成方法](https://github.com/sofn/app-engine/blob/master/frame/src/main/java/com/appengine/auth/spi/MAuthSpi.java) 
 
 2. Basic认证
 Header: Authorization:MAuth username:password
-http标准用户名、密码认证。[生成方法](sofn/app-engine/blob/master/frame/src/main/java/com/appengine/auth/spi/BasicAuthSpi.java) 
+http标准用户名、密码认证。[生成方法](https://github.com/sofn/app-engine/blob/master/frame/src/main/java/com/appengine/auth/spi/BasicAuthSpi.java) 
     
 3. Cookie认证
 上传Cookie： AUTH_COOKIE:1234567899abcdef
-专为嵌套在客户端中的H5页面设计，[值生成方法](sofn/app-engine/blob/master/frame/src/main/java/com/appengine/auth/spi/CookieAuthSpi.java)  
+专为嵌套在客户端中的H5页面设计，[值生成方法](https://github.com/sofn/app-engine/blob/master/frame/src/main/java/com/appengine/auth/spi/CookieAuthSpi.java)  
 客户端调到H5页面可通过服务器端接口转发： http://localhost:8080/proxy?url=http://hosts/the/real/path
 
 4. 内网Header认证
@@ -35,7 +35,7 @@ Header： X-Engine-UID:123456
                        @RateLimitRateConfig(value = 10000, time = TimeUnit.HOURS)})
        })
 ```  
-具体示例参见代码： [值生成方法](sofn/app-engine/blob/master/frame/src/main/java/com/appengine/frame/help/resources/HelpResource.java)  
+具体示例参见代码： [值生成方法](https://github.com/sofn/app-engine/blob/master/frame/src/main/java/com/appengine/frame/help/resources/HelpResource.java)  
  
 2. 接口开放控制、认证控制
 服务器端接口不是所有的都提供给外网调用，可不是所有的都需要通过认证才能调用，所以需要精确的控制  
