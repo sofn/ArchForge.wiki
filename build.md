@@ -2,7 +2,7 @@
 
 #### IDE配置
 * 以Gradle工程方式打开项目
-* [Lombok](wiki/lombok) -- IDE配置Lombok支持
+* [Lombok](lombok) -- IDE配置Lombok支持
 
 #### Redis配置
 * docker方式：执行deploy/bin/init_redis.sh
