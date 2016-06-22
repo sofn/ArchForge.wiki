@@ -5,6 +5,7 @@ app-engine 是一个分布式的App后台快速开发框架,包含了基本的�
  [1.0.0 第一个正式版](sofn/app-engine/archive/V1.0.0.GA.zip) ， see the [ChangeLog](wiki/ChangeLog)。
 
 ## Important Resource
+* [build](wiki/build) -- 项目搭建
 * [Quick Start](wiki/QuickStart) -- 快速开始指南
 * [Design](wiki/Design) -- 设计与选型文档
 * [作者微博](http://weibo.com/soofn)
