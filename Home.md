@@ -6,8 +6,7 @@ app-engine 是一个分布式的App后台快速开发框架,包含了基本的�
 
 ## Important Resource
 * [build](wiki/build) -- 项目搭建
+* [DevProcess](wiki/DevProcess) -- 开发流程
 * [Quick Start](wiki/QuickStart) -- 快速开始指南
 * [Design](wiki/Design) -- 设计与选型文档
 * [作者微博](http://weibo.com/soofn)
-
-
